@@ -1,0 +1,8 @@
+figures_hydration/
+figures_extended/
+
+s11_extended.py
+
+*.pdf
+
+__pycache__/
